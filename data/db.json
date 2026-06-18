@@ -1,0 +1,60 @@
+{
+  "products": [
+    {
+      "id": "p1",
+      "name": "Noise Smart Watch",
+      "price": 2499,
+      "category": "Electronics",
+      "image": "https://images.unsplash.com/photo-1546868871-7041f2a55e12?auto=format&fit=crop&w=700&q=80",
+      "description": "A lightweight smart watch with health tracking, notifications, and a bright display.",
+      "stock": 12
+    },
+    {
+      "id": "p2",
+      "name": "Urban Backpack",
+      "price": 1599,
+      "category": "Fashion",
+      "image": "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?auto=format&fit=crop&w=700&q=80",
+      "description": "Durable everyday backpack with laptop sleeve, bottle pocket, and water-resistant fabric.",
+      "stock": 18
+    },
+    {
+      "id": "p3",
+      "name": "Wireless Headphones",
+      "price": 3299,
+      "category": "Electronics",
+      "image": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=700&q=80",
+      "description": "Comfortable over-ear headphones with deep bass, clear calls, and long battery life.",
+      "stock": 10
+    },
+    {
+      "id": "p4",
+      "name": "Running Shoes",
+      "price": 2799,
+      "category": "Sports",
+      "image": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=700&q=80",
+      "description": "Breathable running shoes with cushioned sole and stable grip for daily workouts.",
+      "stock": 15
+    },
+    {
+      "id": "p5",
+      "name": "Ceramic Coffee Mug",
+      "price": 399,
+      "category": "Home",
+      "image": "https://images.unsplash.com/photo-1514228742587-6b1558fcca3d?auto=format&fit=crop&w=700&q=80",
+      "description": "Minimal ceramic mug with a smooth finish, ideal for coffee, tea, and hot chocolate.",
+      "stock": 30
+    },
+    {
+      "id": "p6",
+      "name": "Desk Lamp",
+      "price": 1199,
+      "category": "Home",
+      "image": "https://images.unsplash.com/photo-1507473885765-e6ed057f782c?auto=format&fit=crop&w=700&q=80",
+      "description": "Adjustable LED desk lamp with warm and cool light modes for study or work.",
+      "stock": 14
+    }
+  ],
+  "users": [],
+  "orders": []
+}

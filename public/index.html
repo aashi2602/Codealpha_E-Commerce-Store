@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ShopEase E-commerce</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <a class="brand" href="#home" aria-label="ShopEase home">
+        <span class="brand-mark">S</span>
+        <span>ShopEase</span>
+      </a>
+      <nav class="nav-actions">
+        <button class="ghost-button" data-scroll="products">Products</button>
+        <button class="ghost-button" data-open-auth>Login</button>
+        <button class="cart-button" data-open-cart>
+          Cart
+          <span id="cartCount">0</span>
+        </button>
+      </nav>
+    </header>
+
+    <main id="home">
+      <section class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow">Fresh deals every day</p>
+          <h1>Simple shopping for everyday products.</h1>
+          <p>
+            Browse products, view details, manage a cart, sign in, and place orders from one clean demo store.
+          </p>
+          <button class="primary-button" data-scroll="products">Start shopping</button>
+        </div>
+        <div class="hero-media" aria-label="Featured shopping collage">
+          <img src="https://images.unsplash.com/photo-1607083206968-13611e3d76db?auto=format&fit=crop&w=900&q=80" alt="Online shopping products" />
+        </div>
+      </section>
+
+      <section class="section-bar">
+        <div>
+          <strong>6</strong>
+          <span>Products</span>
+        </div>
+        <div>
+          <strong>24/7</strong>
+          <span>Ordering</span>
+        </div>
+        <div>
+          <strong>COD</strong>
+          <span>Payment</span>
+        </div>
+      </section>
+
+      <section class="products-section" id="products">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Catalog</p>
+            <h2>Product Listings</h2>
+          </div>
+          <label class="search-box">
+            <span>Search</span>
+            <input id="searchInput" type="search" placeholder="watch, shoes, mug..." />
+          </label>
+        </div>
+        <div id="productGrid" class="product-grid"></div>
+      </section>
+    </main>
+
+    <aside class="drawer" id="cartDrawer" aria-hidden="true">
+      <div class="drawer-panel">
+        <div class="drawer-header">
+          <h2>Shopping Cart</h2>
+          <button class="icon-button" data-close-cart aria-label="Close cart">x</button>
+        </div>
+        <div id="cartItems" class="cart-items"></div>
+        <div class="cart-summary">
+          <div>
+            <span>Total</span>
+            <strong id="cartTotal">Rs 0</strong>
+          </div>
+          <button id="checkoutButton" class="primary-button">Checkout</button>
+        </div>
+      </div>
+    </aside>
+
+    <section class="modal" id="productModal" aria-hidden="true">
+      <div class="modal-panel product-detail">
+        <button class="icon-button modal-close" data-close-product aria-label="Close product details">x</button>
+        <img id="detailImage" alt="" />
+        <div>
+          <p id="detailCategory" class="eyebrow"></p>
+          <h2 id="detailName"></h2>
+          <p id="detailDescription"></p>
+          <p id="detailStock"></p>
+          <strong id="detailPrice" class="detail-price"></strong>
+          <button id="detailAddButton" class="primary-button">Add to cart</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="modal" id="authModal" aria-hidden="true">
+      <div class="modal-panel auth-panel">
+        <button class="icon-button modal-close" data-close-auth aria-label="Close login">x</button>
+        <div class="tabs">
+          <button class="tab active" data-auth-tab="login">Login</button>
+          <button class="tab" data-auth-tab="register">Register</button>
+        </div>
+        <form id="loginForm" class="auth-form">
+          <h2>User Login</h2>
+          <input type="email" name="email" placeholder="Email" required />
+          <input type="password" name="password" placeholder="Password" required />
+          <button class="primary-button" type="submit">Login</button>
+        </form>
+        <form id="registerForm" class="auth-form hidden">
+          <h2>Create Account</h2>
+          <input type="text" name="name" placeholder="Full name" required />
+          <input type="email" name="email" placeholder="Email" required />
+          <input type="password" name="password" placeholder="Password" required minlength="4" />
+          <button class="primary-button" type="submit">Register</button>
+        </form>
+        <p id="authMessage" class="message"></p>
+      </div>
+    </section>
+
+    <section class="modal" id="checkoutModal" aria-hidden="true">
+      <div class="modal-panel checkout-panel">
+        <button class="icon-button modal-close" data-close-checkout aria-label="Close checkout">x</button>
+        <h2>Order Processing</h2>
+        <p id="checkoutUser" class="muted"></p>
+        <form id="checkoutForm">
+          <textarea name="address" placeholder="Delivery address" required></textarea>
+          <select name="paymentMethod">
+            <option>Cash on Delivery</option>
+            <option>UPI</option>
+            <option>Card</option>
+          </select>
+          <button class="primary-button" type="submit">Place Order</button>
+        </form>
+        <div id="orderResult" class="order-result"></div>
+      </div>
+    </section>
+
+    <div id="toast" class="toast" role="status"></div>
+    <script src="app.js"></script>
+  </body>
+</html>
